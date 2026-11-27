@@ -1,40 +1,53 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--                 ASHFAK ALAM | BLUE EDITION                 -->
+<!--                 ASHFAK ALAM | PREMIUM BLUE                 -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ASHFAK%20ALAM&fontSize=55&fontColor=EAF8FF&stroke=00BFFF&strokeWidth=2&animation=fadeIn&color=0:071426,50:0B2D50,100:087EBD&desc=BACKEND%20DEVELOPER%20%7C%20GENERATIVE%20AI%20ENTHUSIAST&descSize=15&descAlignY=72&descColor=8BDFFF" />
+<table border="0" width="100%">
+<tr>
+<td width="72%" valign="middle">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&text=ASHFAK%20ALAM&fontSize=48&fontColor=EAF8FF&stroke=00C8FF&strokeWidth=2&animation=fadeIn&color=0:071426,50:0B2D50,100:087EBD&desc=BACKEND%20DEVELOPER%20%7C%20GENERATIVE%20AI&descSize=13&descAlignY=72&descColor=8BDFFF" width="100%" />
 
 <br/>
 
-<img src="https://github.com/ashfak99.png" width="155" height="155" alt="Ashfak Alam" />
-
-<br/>
-
-<a href="https://portfolio-lime-nine-rn7pdx1ke7.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-087EBD?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/ashfak99">
-<img src="https://img.shields.io/badge/GITHUB-0B2545?style=for-the-badge&logo=github&logoColor=00C8FF" />
-</a>
-<a href="https://linkedin.com/in/ashfak-alam">
-<img src="https://img.shields.io/badge/LINKEDIN-0866C6?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://instagram.com/ashfak__alam_">
-<img src="https://img.shields.io/badge/INSTAGRAM-155E91?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://x.com/ashfak_alam_99">
-<img src="https://img.shields.io/badge/FOLLOW%20ON%20X-0B2545?style=for-the-badge&logo=x&logoColor=white" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+Backend+Systems+%26+APIs;Exploring+Generative+AI+%26+LLMs;Designing+Scalable+Software+Architecture;Build.+Learn.+Innovate." />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Backend+Systems+%26+APIs;Exploring+Generative+AI+%26+LLMs;Designing+Scalable+Software+Architecture;Learning.+Building.+Innovating." />
+<a href="https://portfolio-lime-nine-rn7pdx1ke7.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-087EBD?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/ashfak99"><img src="https://img.shields.io/badge/GITHUB-0B2545?style=for-the-badge&logo=github&logoColor=00C8FF" /></a>
+<a href="https://linkedin.com/in/ashfak-alam"><img src="https://img.shields.io/badge/LINKEDIN-0866C6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ashfak99&label=PROFILE+VIEWS&color=087EBD&style=for-the-badge" />
+<a href="https://instagram.com/ashfak__alam_"><img src="https://img.shields.io/badge/INSTAGRAM-155E91?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="https://x.com/ashfak_alam_99"><img src="https://img.shields.io/badge/FOLLOW%20ON%20X-0B2545?style=flat-square&logo=x&logoColor=white" /></a>
+
+</td>
+
+<td width="28%" align="center" valign="middle">
+
+<br/>
+
+<img src="https://github.com/ashfak99.png?size=400" width="190" alt="Ashfak Alam - GitHub Profile" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ASHFAK%20ALAM-0B2545?style=for-the-badge&labelColor=071426" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/BACKEND%20%2B%20GENAI-087EBD?style=flat-square" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ashfak99&label=PROFILE+VIEWS&color=087EBD&style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -142,10 +155,14 @@ I believe in understanding the engineering behind software rather than just maki
 <table>
 <tr>
 <td width="50%">
+
 <img src="https://github-readme-stats.vercel.app/api?username=ashfak99&show_icons=true&hide_border=true&bg_color=071426&title_color=00C8FF&icon_color=38BDF8&text_color=C9E8FF&ring_color=00C8FF&include_all_commits=true" width="100%" />
+
 </td>
 <td width="50%">
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashfak99&layout=compact&hide_border=true&bg_color=071426&title_color=00C8FF&text_color=C9E8FF&langs_count=8" width="100%" />
+
 </td>
 </tr>
 </table>
@@ -217,11 +234,7 @@ I believe in understanding the engineering behind software rather than just maki
 
 <table>
 <tr>
-<td width="15%" align="center">
-
-🎓
-
-</td>
+<td width="15%" align="center">🎓</td>
 <td>
 
 **Bachelor of Technology – Computer Science & Engineering**
@@ -231,11 +244,7 @@ Aliah University
 </td>
 </tr>
 <tr>
-<td align="center">
-
-💻
-
-</td>
+<td align="center">💻</td>
 <td>
 
 **Diploma – Computer Engineering**
