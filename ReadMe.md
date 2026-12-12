@@ -23,7 +23,7 @@
 <br/>
 
 <a href="https://instagram.com/ashfak__alam_"><img src="https://img.shields.io/badge/INSTAGRAM-155E91?style=flat-square&logo=instagram&logoColor=white" /></a>
-<a href="https://x.com/ashfak_alam_99"><img src="https://img.shields.io/badge/FOLLOW%20ON%20X-0B2545?style=flat-square&logo=x&logoColor=white" /></a>
+<a href="https://x.com/AshfakAlam83645"><img src="https://img.shields.io/badge/FOLLOW%20ON%20X-0B2545?style=flat-square&logo=x&logoColor=white" /></a>
 
 </td>
 
